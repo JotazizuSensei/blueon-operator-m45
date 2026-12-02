@@ -1,16 +1,16 @@
 {
   "em": {
-    "date": "2026-11-27",
+    "date": "2026-12-01",
     "numbers": [
-      12,
+      10,
+      14,
+      15,
       17,
-      26,
-      34,
-      38
+      23
     ],
     "extras": [
-      5,
-      9
+      8,
+      12
     ],
     "source": "Jogos Santa Casa — resultado oficial",
     "sourceUrl": "https://www.jogossantacasa.pt/web/ResultsBoard/euromilhoes",
@@ -40,5 +40,5 @@
     "sourceUrl": "https://www.jogossantacasa.pt/web/SCCartazResult/m1lhao",
     "official": true
   },
-  "updatedAt": "2026-12-01T08:54:11.977459+00:00"
+  "updatedAt": "2026-12-02T04:30:28.261874+00:00"
 }
