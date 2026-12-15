@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-14",
   "numbers": [
-    10,
-    15,
-    21,
-    22,
-    36,
-    39
+    6,
+    12,
+    16,
+    20,
+    30,
+    37
   ],
   "source": "Jogos Santa Casa — resultado oficial",
   "sourceUrl": "https://www.jogossantacasa.pt/web/ResultsBoard/EuroDreams",
   "official": true,
-  "dream": 4
+  "dream": 1
 }
