@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-15",
   "numbers": [
-    22,
+    11,
+    19,
     25,
-    32,
-    37,
-    39
+    43,
+    50
   ],
   "source": "Jogos Santa Casa — resultado oficial",
   "sourceUrl": "https://www.jogossantacasa.pt/web/ResultsBoard/euromilhoes",
   "official": true,
   "stars": [
-    3,
-    4
+    2,
+    6
   ],
   "m1": "",
-  "updatedAt": "2026-12-15T14:37:04.607054+00:00"
+  "updatedAt": "2026-12-16T02:57:19.634182+00:00"
 }
