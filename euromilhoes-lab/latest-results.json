@@ -17,17 +17,17 @@
     "official": true
   },
   "ed": {
-    "date": "2026-12-14",
+    "date": "2026-12-17",
     "numbers": [
-      6,
-      12,
-      16,
-      20,
-      30,
-      37
+      8,
+      13,
+      21,
+      29,
+      33,
+      34
     ],
     "extras": [
-      1
+      5
     ],
     "source": "Jogos Santa Casa — resultado oficial",
     "sourceUrl": "https://www.jogossantacasa.pt/web/ResultsBoard/EuroDreams",
@@ -40,5 +40,5 @@
     "sourceUrl": "https://www.jogossantacasa.pt/web/SCCartazResult/m1lhao",
     "official": true
   },
-  "updatedAt": "2026-12-16T17:58:08.038907+00:00"
+  "updatedAt": "2026-12-17T22:42:49.602153+00:00"
 }
