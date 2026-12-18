@@ -1,12 +1,12 @@
 {
   "em": {
-    "date": "2026-12-15",
+    "date": "2026-12-18",
     "numbers": [
-      11,
-      19,
-      25,
-      43,
-      50
+      34,
+      36,
+      42,
+      44,
+      48
     ],
     "extras": [
       2,
@@ -40,5 +40,5 @@
     "sourceUrl": "https://www.jogossantacasa.pt/web/SCCartazResult/m1lhao",
     "official": true
   },
-  "updatedAt": "2026-12-18T13:54:40.499570+00:00"
+  "updatedAt": "2026-12-18T22:40:44.883967+00:00"
 }
